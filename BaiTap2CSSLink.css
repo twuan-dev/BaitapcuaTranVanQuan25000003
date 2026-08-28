@@ -1,0 +1,107 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.bang {
+    width: 750px;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border: 2px solid #e03838;
+}
+
+.daude {
+    background-color: #e03838;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 18px;
+    text-align: right;
+    padding: 10px 20px;
+}
+
+.anh {
+    background-color: #e03838;
+    width: 140px;
+    text-align: center;
+    vertical-align: middle;
+    padding: 5px;
+    border: 2px solid #e03838
+}
+
+.anh img {
+    max-width: 95%;
+    height: auto;
+    border: 1px solid #ffffff;
+}
+
+.khoangtrang {
+    background-color: #ffffff;
+    height: 10px;
+    border: 3px;
+    border-color: #e03838;
+}
+
+.title {
+    background-color: #ffcccc;
+    color: #d60000;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 15px;
+    border: 2px solid #e03838;
+}
+
+.khuvucnoidung {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.noidung {
+    vertical-align: top;
+    padding: 15px;
+    width: 50%;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.borderright {
+    border-right: 2px solid #e03838;
+}
+
+.ovuongdo {
+    color: #d60000;
+    font-weight: bold;
+    font-size: 15px;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+}
+
+.ovuongdo::before {
+    content: "❏";
+    margin-right: 6px;
+    font-size: 12px;
+}
+
+ul {
+    margin: 0 0 15px 0;
+    padding-left: 20px;
+}
+
+ol {
+    margin: 0;
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+    text-align: justify;
+}
+
+.indamchu {
+    font-weight: bold;
+    font-style: italic;
+}
